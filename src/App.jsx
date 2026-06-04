@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import Random from './components/Random';
 import Tag from './components/Tag';
 import './App.css';
